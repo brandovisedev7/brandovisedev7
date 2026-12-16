@@ -16,7 +16,7 @@
   <img src="https://komarev.com/ghpvc/?username=brandovisedev7&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="30" alt="" /> About me
 
@@ -47,7 +47,16 @@ class Hussain:
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Puzzle%20Piece.png" width="20" alt="" /> I enjoy turning messy real-world conversations into reliable, testable systems
 - <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="20" alt="" /> Fun fact: I designed **RISC-V 32-bit logic in Chisel** before I built LLM agents
 
----
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" width="30" alt="" /> Why work with me
+
+| Strength | What it means |
+|---|---|
+| **Full-stack depth** | From RISC-V logic in Chisel to APIs, databases and LLM agents: I understand the whole system, not just one layer |
+| **Production mindset** | I ship AI that runs on real customer conversations, with guardrails, reviews and fallbacks for every external call |
+| **Evidence, not opinions** | Changes are proven with tests and repeated LLM runs; I report pass rates and name what was not tested |
+| **Clear communication** | Short plans before code, written trade-offs, and write-ups the next developer can reuse |
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" alt="" /> What I work on
 
@@ -86,7 +95,7 @@ class Hussain:
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" width="24" alt="" /> **Engineering practice**
 - Test suites with thousands of automated tests
-- Architecture contracts enforced in CI
+- Architecture contracts checked in CI
 - Privacy by design: no personal data in logs or prompts
 - Root-cause debugging over patching symptoms
 
@@ -94,7 +103,25 @@ class Hussain:
 </tr>
 </table>
 
----
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Spiral%20Calendar.png" width="30" alt="" /> My journey
+
+```mermaid
+timeline
+    title From hardware to AI agents
+    Foundations : BEE Computer Systems Engineering
+                : RISC-V 32-bit design in Chisel and Scala
+    Backend : Python with Django and Flask
+            : FastAPI and REST API design
+            : ERPNext dashboards and APIs
+    Data and Infra : PostgreSQL and database design
+                   : Docker, Linux, AWS, Contabo, Hostinger
+    2024 onwards : LLMs, RAG, fine-tuning, image recognition
+                 : LangChain and LangGraph
+    Today : Production AI customer-support agents
+          : Guardrails, reviewers and evaluation
+```
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Building%20Construction.png" width="30" alt="" /> How I build an AI support agent
 
@@ -123,7 +150,28 @@ flowchart LR
 
 </details>
 
----
+<details>
+<summary><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Left.png" width="22" alt="" /> <b>How I build a RAG pipeline</b> (click to expand)</summary>
+
+<br />
+
+```mermaid
+flowchart LR
+    A[Documents] --> B[Clean & chunk]
+    B --> C[Embeddings]
+    C --> D[(Vector + keyword index)]
+    Q[User question] --> E[Query rewrite]
+    E --> D
+    D --> F[Rerank]
+    F --> G[LLM answer<br/>with citations]
+    G --> H{Grounded?}
+    H -- yes --> I[Answer]
+    H -- no --> J["Say I don't know or escalate"]
+```
+
+</details>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" alt="" /> Tech stack
 
@@ -145,7 +193,7 @@ flowchart LR
   <img src="https://img.shields.io/badge/Chisel-RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="Chisel RISC-V" />
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="" /> GitHub activity
 
@@ -166,7 +214,7 @@ flowchart LR
   </picture>
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="30" alt="" /> How I work
 
@@ -174,7 +222,11 @@ flowchart LR
 > write the tests, have it reviewed by someone who did not write it, and only call it done
 > when the real user journey works end to end.
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="" />
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=500&lines=Thanks+for+stopping+by!;Let's+build+something+reliable+together" alt="Thanks" />
+</p>
 
 <!-- Footer -->
 <p align="center">
