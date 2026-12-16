@@ -1,80 +1,132 @@
-<h1 align="center">Hi, I'm Hussain 👋</h1>
-
+<!-- Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Backend+%26+AI+Engineer;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL;LLM+Agents+%C2%B7+RAG+%C2%B7+LangGraph;Docker+%C2%B7+Linux+%C2%B7+AWS" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hussain&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Backend%20%26%20AI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Header" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=brandovisedev7&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=I+build+production+APIs+and+the+AI+systems+on+top+of+them;LLM+agents+%C2%B7+RAG+%C2%B7+Guardrails+%C2%B7+Evaluation;Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker;From+RISC-V+in+Chisel+to+distributed+backends" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI%20Engineering-0e75b6?style=flat-square" alt="Focus" />
+  <img src="https://komarev.com/ghpvc/?username=brandovisedev7&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
 ---
 
 ### 🧑‍💻 About me
 
-- 🔧 **Backend & AI Engineer** who builds production APIs and the AI systems on top of them
-- 🤖 Working on **AI customer-support agents**: LLM orchestration, guardrails, reviewers and evaluation
-- 🧠 Deep interest in **transformers and LLMs**: RAG, fine-tuning, agent workflows
-- 🏗️ Background in **computer systems engineering**: from RISC-V 32-bit design in Chisel/Scala up to distributed backends
-- ⚡ I care about correctness first: tests, independent review and real end-to-end checks before "done"
+```python
+class Hussain:
+    role       = "Backend & AI Engineer"
+    education  = "BEE, Computer Systems Engineering"
+    backend    = ["Python", "FastAPI", "Django", "Flask", "REST API design", "ERPNext"]
+    data       = ["PostgreSQL", "Database design", "Distributed systems"]
+    ai         = ["LLM agents", "RAG", "Fine-tuning", "Image recognition", "LangChain", "LangGraph"]
+    infra      = ["Docker", "Linux", "AWS", "Contabo", "Hostinger"]
+    hardware   = ["RISC-V 32-bit design", "Chisel", "Scala"]
+
+    def principles(self):
+        return [
+            "Correctness first, then efficiency, then cost",
+            "Every change ships with tests and an independent review",
+            "Done means tested end to end, not 'it compiled'",
+        ]
+```
+
+---
+
+### 🚀 What I work on
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🤖 Production AI agents**
+- Multilingual customer-support agent running in production
+- Multi-model pipelines: drafting model, SOP picker and independent **LLM reviewer guardrails**
+- Prompt and knowledge-base engineering with size guards and regression replays
+- Evaluation: simulator runs on real ticket transcripts, measured as pass rates over repeated runs
+
+</td>
+<td width="50%" valign="top">
+
+**⚙️ Backend & data**
+- REST APIs in **FastAPI**, Django and Flask; webhook-driven integrations
+- **PostgreSQL** schema design, migrations and row-level security
+- ERPNext customisation: dashboards and APIs
+- Dockerised services on Linux, deployed on AWS, Contabo and Hostinger
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 Machine learning**
+- RAG pipelines: retrieval, chunking and grounding
+- Fine-tuning language models
+- Training image-recognition models
+- Chatbots in code, low-code and no-code stacks
+
+</td>
+<td width="50%" valign="top">
+
+**🔬 Engineering practice**
+- Test suites with thousands of automated tests
+- Architecture contracts enforced in CI
+- Privacy by design: no personal data in logs or prompts
+- Root-cause debugging over patching symptoms
+
+</td>
+</tr>
+</table>
 
 ---
 
 ### 🛠️ Tech stack
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-
-**Backend**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![ERPNext](https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=frappe&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-**AI / ML**
-
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge)
-
-**Data & Infrastructure**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-
----
-
-### 📊 GitHub stats
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=brandovisedev7&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brandovisedev7&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,supabase,docker,linux,aws,git,github,bash,scala&perline=7" alt="Tech stack" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=brandovisedev7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=brandovisedev7&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=brandovisedev7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
+  <img src="https://img.shields.io/badge/LLM%20Agents-412991?style=for-the-badge" alt="LLM Agents" />
+  <img src="https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logo=frappe&logoColor=white" alt="ERPNext" />
+  <img src="https://img.shields.io/badge/Chisel-RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="Chisel RISC-V" />
 </p>
 
 ---
 
-<p align="center"><i>Building reliable software, one tested change at a time.</i></p>
+### 📊 GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brandovisedev7&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://streak-stats.demolab.com?user=brandovisedev7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brandovisedev7/brandovisedev7/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brandovisedev7/brandovisedev7/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/brandovisedev7/brandovisedev7/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+### 💡 How I work
+
+> I treat every change as if it goes to production tomorrow: plan the full change first,
+> write the tests, have it reviewed by someone who did not write it, and only call it done
+> when the real user journey works end to end.
+
+---
+
+<!-- Footer -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
+</p>
