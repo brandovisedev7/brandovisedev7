@@ -8,13 +8,17 @@
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="40" alt="" /> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="40" alt="" /> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="40" alt="" /> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="40" alt="" /> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="40" alt="" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Focus-Backend%20%26%20AI%20Engineering-0e75b6?style=flat-square" alt="Focus" />
   <img src="https://komarev.com/ghpvc/?username=brandovisedev7&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
 ---
 
-### 🧑‍💻 About me
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" width="30" alt="" /> About me
 
 ```python
 class Hussain:
@@ -34,15 +38,24 @@ class Hussain:
         ]
 ```
 
+<p align="center">
+  <img width="360" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" />
+</p>
+
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="20" alt="" /> Currently building **production AI customer-support agents**
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="20" alt="" /> Going deeper into **agent evaluation, guardrails and LangGraph workflows**
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Puzzle%20Piece.png" width="20" alt="" /> I enjoy turning messy real-world conversations into reliable, testable systems
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="20" alt="" /> Fun fact: I designed **RISC-V 32-bit logic in Chisel** before I built LLM agents
+
 ---
 
-### 🚀 What I work on
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" alt="" /> What I work on
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🤖 Production AI agents**
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="24" alt="" /> **Production AI agents**
 - Multilingual customer-support agent running in production
 - Multi-model pipelines: drafting model, SOP picker and independent **LLM reviewer guardrails**
 - Prompt and knowledge-base engineering with size guards and regression replays
@@ -51,7 +64,7 @@ class Hussain:
 </td>
 <td width="50%" valign="top">
 
-**⚙️ Backend & data**
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="24" alt="" /> **Backend & data**
 - REST APIs in **FastAPI**, Django and Flask; webhook-driven integrations
 - **PostgreSQL** schema design, migrations and row-level security
 - ERPNext customisation: dashboards and APIs
@@ -62,7 +75,7 @@ class Hussain:
 <tr>
 <td width="50%" valign="top">
 
-**🧠 Machine learning**
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sparkles.png" width="24" alt="" /> **Machine learning**
 - RAG pipelines: retrieval, chunking and grounding
 - Fine-tuning language models
 - Training image-recognition models
@@ -71,7 +84,7 @@ class Hussain:
 </td>
 <td width="50%" valign="top">
 
-**🔬 Engineering practice**
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Microscope.png" width="24" alt="" /> **Engineering practice**
 - Test suites with thousands of automated tests
 - Architecture contracts enforced in CI
 - Privacy by design: no personal data in logs or prompts
@@ -83,7 +96,36 @@ class Hussain:
 
 ---
 
-### 🛠️ Tech stack
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Building%20Construction.png" width="30" alt="" /> How I build an AI support agent
+
+```mermaid
+flowchart LR
+    A[Customer message] --> B[Language & intent detection]
+    B --> C[SOP picker<br/>selects the right playbooks]
+    C --> D[Drafting LLM<br/>+ live tool lookups]
+    D --> E{LLM reviewer<br/>guardrails}
+    E -- revise --> D
+    E -- approved --> F[Reply sent]
+    E -- unsure --> G[Handoff to human team]
+```
+
+<details>
+<summary><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Test%20Tube.png" width="22" alt="" /> <b>My definition of done</b> (click to expand)</summary>
+
+<br />
+
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="18" alt="" /> Requirements checked point by point against the implementation
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="18" alt="" /> Full unit suite plus behaviour tests for the changed area
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="18" alt="" /> LLM behaviour measured over repeated runs, reported as pass rates
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="18" alt="" /> Independent review by someone (or something) that did not write the code
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="18" alt="" /> The real user journey tested end to end
+- <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="18" alt="" /> Anything not tested is named as not tested
+
+</details>
+
+---
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="30" alt="" /> Tech stack
 
 <table align="center">
 <tr><td align="center"><b>Languages & Backend</b></td><td align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,scala,bash" alt="Languages and backend" /></td></tr>
@@ -105,11 +147,15 @@ class Hussain:
 
 ---
 
-### 📊 GitHub activity
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="30" alt="" /> GitHub activity
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=brandovisedev7&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=brandovisedev7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brandovisedev7&theme=tokyonight" alt="Profile details" />
 </p>
 
 <p align="center">
@@ -122,7 +168,7 @@ class Hussain:
 
 ---
 
-### 💡 How I work
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="30" alt="" /> How I work
 
 > I treat every change as if it goes to production tomorrow: plan the full change first,
 > write the tests, have it reviewed by someone who did not write it, and only call it done
