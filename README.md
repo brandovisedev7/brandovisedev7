@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hussain&fontSize=60&fontColor=ffffff&fontAlignY=35&desc=Backend%20%26%20AI%20Engineer&descAlignY=58&descSize=20&animation=fadeIn" alt="Header" />
+  <img width="100%" src="./assets/header.svg" alt="Header" />
 </p>
 
 <p align="center">
@@ -104,7 +104,7 @@ class Hussain:
 ### 📊 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brandovisedev7&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=brandovisedev7&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
   <img height="170" src="https://streak-stats.demolab.com?user=brandovisedev7&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
@@ -128,5 +128,5 @@ class Hussain:
 
 <!-- Footer -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer" />
 </p>
