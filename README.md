@@ -85,9 +85,13 @@ class Hussain:
 
 ### 🛠️ Tech stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,supabase,docker,linux,aws,git,github,bash,scala&perline=7" alt="Tech stack" />
-</p>
+<table align="center">
+<tr><td align="center"><b>Languages & Backend</b></td><td align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,scala,bash" alt="Languages and backend" /></td></tr>
+<tr><td align="center"><b>AI / ML</b></td><td align="center"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda" alt="AI and ML" /></td></tr>
+<tr><td align="center"><b>Databases</b></td><td align="center"><img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite" alt="Databases" /></td></tr>
+<tr><td align="center"><b>DevOps & Cloud</b></td><td align="center"><img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,nginx,aws,githubactions" alt="DevOps and cloud" /></td></tr>
+<tr><td align="center"><b>Tools</b></td><td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Tools" /></td></tr>
+</table>
 
 <p align="center">
   <img src="https://img.shields.io/badge/LLM%20Agents-412991?style=for-the-badge" alt="LLM Agents" />
